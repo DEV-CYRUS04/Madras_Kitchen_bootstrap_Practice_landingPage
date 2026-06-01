@@ -1,9 +1,13 @@
 .gradient-background {
-  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background: linear-gradient(
+    300deg,
+    #ffb300,
+    #ff7043,
+    #43a047
+  );
   background-size: 180% 180%;
   animation: gradient-animation 18s ease infinite;
 }
-
 @keyframes gradient-animation {
   0% {
     background-position: 0% 50%;
@@ -22,7 +26,20 @@
   border-radius: 0.75rem;
 }
 
-.profile-img {
-  height: 100px;
+.profile {
+  height: 150px;
+  width: 150px;
   border-radius: 50%;
+}
+
+#Title{
+  position:relative;
+}
+
+.logo{
+  position:absolute;
+  top:0;
+  left:0;
+  width: 270px;
+  height:auto;
 }
